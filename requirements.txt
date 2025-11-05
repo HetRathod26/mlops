@@ -1,0 +1,41 @@
+# Core Python Libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+xgboost
+lightgbm
+
+# Deep Learning (optional but useful)
+tensorflow
+torch
+torchvision
+
+# Flask API
+flask
+flask-cors
+
+# Model Tracking and MLOps Tools
+mlflow
+dvc
+
+# Utilities
+requests
+tqdm
+pyyaml
+
+# Logging and Monitoring
+prometheus-client
+
+# Testing
+pytest
+
+# Data Handling
+openpyxl
+
+# Visualization (optional)
+plotly
